@@ -1,0 +1,59 @@
+
+name: Feature Request
+description: Suggest a new feature or improvement for EQ-2800.
+title: "[FEATURE] "
+labels: ["feature-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve EQ-2800.
+        Please describe your suggestion clearly.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Need
+      description: What problem or limitation would this feature address?
+      placeholder: Describe the current limitation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the feature or improvement you would like.
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Expected Benefits
+      description: How would this feature improve the software?
+    validations:
+      required: false
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feature Category
+      options:
+        - Seismic calculations
+        - Design spectrum
+        - ETABS integration
+        - PDF reports
+        - User interface
+        - Import / Export
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+      description: Add examples, screenshots, or other relevant details.
+    validations:
+      required: false
