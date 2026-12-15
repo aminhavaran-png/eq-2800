@@ -1,13 +1,14 @@
 # EQ-2800
+
 ### Seismic Static Load Calculator | Iranian Standard 2800 – 5th Edition
 
 **EQ-2800** is a free engineering tool developed to calculate lateral seismic forces using the equivalent static force procedure, based on the **Building Design Against Earthquake Regulations (Iranian Standard 2800), 5th Edition**.
 
 ## Features
 
-- **Seismic parameters from zoning maps:** Retrieve `S<sub>s</sub>` and `S<sub>1</sub>` from the official seismic zoning maps using geographic coordinates.
+- **Seismic parameters from zoning maps:** Retrieve $S_s$ and $S_1$ from the official seismic zoning maps using geographic coordinates.
 - **Design spectrum and seismic classification:** Calculate the design spectrum, seismic design group/category, fundamental period, and irregularity factor.
-- **Seismic coefficients:** Calculate the \(C\) and \(k\) coefficients for seismic design and displacement calculations, including values intended for input into ETABS.
+- **Seismic coefficients:** Calculate the $C$ and $k$ coefficients for seismic design and displacement calculations, including values intended for input into ETABS.
 - **Vertical distribution and torsion:** Calculate vertical distribution of seismic forces, accidental torsion, and allowable displacement (optional).
 - **PDF report:** Generate a report containing calculation formulas, references, and maps.
 
@@ -22,8 +23,8 @@ The downloadable application will be provided here after the first official rele
 **Amin Havaran, Ph.D. in Structural Engineering**  
 HAVARAN ENG
 
-- Website: https://havaraneng.ir/
-- Email: HavaranENG@gmail.com
+- Website: [https://havaraneng.ir/](https://havaraneng.ir/)
+- Email: [HavaranENG@gmail.com](mailto:HavaranENG@gmail.com)
 
 ## Important Notice
 
@@ -40,15 +41,16 @@ Copying, distribution, or commercial use without written permission is prohibite
 ---
 
 # نرم‌افزار EQ-2800
+
 ### محاسبه نیروی جانبی زلزله به روش استاتیکی معادل | استاندارد ۲۸۰۰، ویرایش پنجم
 
 **EQ-2800** یک ابزار مهندسی رایگان برای محاسبه نیروی جانبی زلزله به روش استاتیکی معادل، بر اساس **آیین‌نامه طراحی ساختمان‌ها در برابر زلزله (استاندارد ۲۸۰۰ ایران)، ویرایش پنجم** است.
 
 ## امکانات نرم‌افزار
 
-- **استخراج پارامترهای لرزه‌ای از نقشه‌های پهنه‌بندی:**دریافت مقادیر `S<sub>s</sub>` و `S<sub>1</sub>` از نقشه‌های رسمی پهنه‌بندی لرزه‌ای با استفاده از مختصات جغرافیایی.
+- **استخراج پارامترهای لرزه‌ای از نقشه‌های پهنه‌بندی:** دریافت مقادیر $S_s$ و $S_1$ از نقشه‌های رسمی پهنه‌بندی لرزه‌ای با استفاده از مختصات جغرافیایی.
 - **طیف طرح و طبقه‌بندی لرزه‌ای:** محاسبه طیف طرح، گروه/رده لرزه‌ای، زمان تناوب اصلی و ضریب نامنظمی.
-- **ضرایب لرزه‌ای:** محاسبه ضرایب \(C\) و \(k\) برای طراحی لرزه‌ای و محاسبات تغییرمکان، شامل مقادیر موردنیاز برای ورود به ETABS.
+- **ضرایب لرزه‌ای:** محاسبه ضرایب $C$ و $k$ برای طراحی لرزه‌ای و محاسبات تغییرمکان، شامل مقادیر موردنیاز برای ورود به ETABS.
 - **توزیع قائم نیرو و پیچش:** محاسبه توزیع قائم نیروی زلزله، پیچش اتفاقی و تغییرمکان مجاز (به‌صورت اختیاری).
 - **گزارش PDF:** تهیه گزارش شامل روابط و فرمول‌های محاسباتی، مراجع و نقشه‌ها.
 
@@ -63,8 +65,8 @@ Copying, distribution, or commercial use without written permission is prohibite
 **امین حواران، دکتری مهندسی سازه**  
 HAVARAN ENG
 
-- وب‌سایت: https://havaraneng.ir/fa/
-- ایمیل: HavaranENG@gmail.com
+- وب‌سایت: [https://havaraneng.ir/fa/](https://havaraneng.ir/fa/)
+- ایمیل: [HavaranENG@gmail.com](mailto:HavaranENG@gmail.com)
 
 ## سلب مسئولیت
 
