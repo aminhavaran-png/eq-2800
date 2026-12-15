@@ -1,0 +1,88 @@
+
+name: Bug Report
+description: Report a software error or an unexpected calculation result.
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue with EQ-2800.
+        Please provide as much detail as possible.
+
+  - type: input
+    id: version
+    attributes:
+      label: Software Version
+      description: Which version of EQ-2800 are you using?
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: operating_system
+    attributes:
+      label: Operating System
+      placeholder: e.g. Windows 11 64-bit
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue Category
+      options:
+        - Calculation error
+        - Incorrect seismic parameters
+        - Design spectrum issue
+        - ETABS-related issue
+        - PDF report issue
+        - Application crash
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Problem Description
+      description: Describe the problem clearly.
+      placeholder: What happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Explain how the problem can be reproduced.
+      placeholder: |
+        1. Open the application.
+        2. Enter the input data.
+        3. Run the calculation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Result
+      description: What result did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Result
+      description: What result did you get?
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or Supporting Files
+      description: Attach screenshots or relevant files, if available.
+    validations:
+      required: false
